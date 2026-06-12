@@ -1,0 +1,1604 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="SymbolSearchPersistentStateComponent">
+    <option name="entries">
+      <map>
+        <entry key="$PROJECT_DIR$/AutomationQA/RestAPIDEmo/src/main/java/com/baserestassured/BaseTest.java">
+          <value>
+            <FileEntry>
+              <option name="meta">
+                <FileMeta>
+                  <option name="timeStamp" value="1745240881424" />
+                  <option name="hash" value="1089295108" />
+                </FileMeta>
+              </option>
+              <option name="records">
+                <list>
+                  <SymbolRecordBean>
+                    <option name="name" value="BaseTest" />
+                    <option name="kind" value="CLASS" />
+                    <option name="filePath" value="$PROJECT_DIR$/AutomationQA/RestAPIDEmo/src/main/java/com/baserestassured/BaseTest.java" />
+                    <option name="startLine" value="11" />
+                    <option name="endLine" value="37" />
+                    <option name="endCharacter" value="1" />
+                    <option name="language" value="java" />
+                  </SymbolRecordBean>
+                  <SymbolRecordBean>
+                    <option name="name" value="spec" />
+                    <option name="kind" value="VARIABLE" />
+                    <option name="filePath" value="$PROJECT_DIR$/AutomationQA/RestAPIDEmo/src/main/java/com/baserestassured/BaseTest.java" />
+                    <option name="startLine" value="12" />
+                    <option name="startCharacter" value="35" />
+                    <option name="endLine" value="12" />
+                    <option name="endCharacter" value="39" />
+                    <option name="language" value="java" />
+                  </SymbolRecordBean>
+                  <SymbolRecordBean>
+                    <option name="name" value="setUp" />
+                    <option name="kind" value="METHOD" />
+                    <option name="filePath" value="$PROJECT_DIR$/AutomationQA/RestAPIDEmo/src/main/java/com/baserestassured/BaseTest.java" />
+                    <option name="startLine" value="13" />
+                    <option name="startCharacter" value="4" />
+                    <option name="endLine" value="18" />
+                    <option name="endCharacter" value="5" />
+                    <option name="language" value="java" />
+                  </SymbolRecordBean>
+                  <SymbolRecordBean>
+                    <option name="name" value="createBookingMethod" />
+                    <option name="kind" value="METHOD" />
+                    <option name="filePath" value="$PROJECT_DIR$/AutomationQA/RestAPIDEmo/src/main/java/com/baserestassured/BaseTest.java" />
+                    <option name="startLine" value="19" />
+                    <option name="startCharacter" value="4" />
+                    <option name="endLine" value="36" />
+                    <option name="endCharacter" value="5" />
+                    <option name="language" value="java" />
+                  </SymbolRecordBean>
+                  <SymbolRecordBean>
+                    <option name="name" value="body" />
+                    <option name="kind" value="VARIABLE" />
+                    <option name="filePath" value="$PROJECT_DIR$/AutomationQA/RestAPIDEmo/src/main/java/com/baserestassured/BaseTest.java" />
+                    <option name="startLine" value="21" />
+                    <option name="startCharacter" value="19" />
+                    <option name="endLine" value="21" />
+                    <option name="endCharacter" value="42" />
+                    <option name="language" value="java" />
+                  </SymbolRecordBean>
+                  <SymbolRecordBean>
+                    <option name="name" value="bookingdates" />
+                    <option name="kind" value="VARIABLE" />
+                    <option name="filePath" value="$PROJECT_DIR$/AutomationQA/RestAPIDEmo/src/main/java/com/baserestassured/BaseTest.java" />
+                    <option name="startLine" value="27" />
+                    <option name="startCharacter" value="19" />
+                    <option name="endLine" value="27" />
+                    <option name="endCharacter" value="50" />
+                    <option name="language" value="java" />
+                  </SymbolRecordBean>
+                  <SymbolRecordBean>
+                    <option name="name" value="response" />
+                    <option name="kind" value="VARIABLE" />
+                    <option name="filePath" value="$PROJECT_DIR$/AutomationQA/RestAPIDEmo/src/main/java/com/baserestassured/BaseTest.java" />
+                    <option name="startLine" value="34" />
+                    <option name="startCharacter" value="17" />
+                    <option name="endLine" value="34" />
+                    <option name="endCharacter" value="120" />
+                    <option name="language" value="java" />
+                  </SymbolRecordBean>
+                </list>
+              </option>
+            </FileEntry>
+          </value>
+        </entry>
+        <entry key="$PROJECT_DIR$/AutomationQA/RestAPIDEmo/src/main/java/com/baserestassured/Booking.java">
+          <value>
+            <FileEntry>
+              <option name="meta">
+                <FileMeta>
+                  <option name="timeStamp" value="1745398211392" />
+                  <option name="hash" value="-2041231352" />
+                </FileMeta>
+              </option>
+              <option name="records">
+                <list>
+                  <SymbolRecordBean>
+                    <option name="name" value="Booking" />
+                    <option name="kind" value="CLASS" />
+                    <option name="filePath" value="$PROJECT_DIR$/AutomationQA/RestAPIDEmo/src/main/java/com/baserestassured/Booking.java" />
+                    <option name="startLine" value="3" />
+                    <option name="endLine" value="80" />
+                    <option name="endCharacter" value="1" />
+                    <option name="language" value="java" />
+                  </SymbolRecordBean>
+                  <SymbolRecordBean>
+                    <option name="name" value="firstname" />
+                    <option name="kind" value="VARIABLE" />
+                    <option name="filePath" value="$PROJECT_DIR$/AutomationQA/RestAPIDEmo/src/main/java/com/baserestassured/Booking.java" />
+                    <option name="startLine" value="4" />
+                    <option name="startCharacter" value="19" />
+                    <option name="endLine" value="4" />
+                    <option name="endCharacter" value="28" />
+                    <option name="language" value="java" />
+                  </SymbolRecordBean>
+                  <SymbolRecordBean>
+                    <option name="name" value="lastname" />
+                    <option name="kind" value="VARIABLE" />
+                    <option name="filePath" value="$PROJECT_DIR$/AutomationQA/RestAPIDEmo/src/main/java/com/baserestassured/Booking.java" />
+                    <option name="startLine" value="4" />
+                    <option name="startCharacter" value="29" />
+                    <option name="endLine" value="4" />
+                    <option name="endCharacter" value="37" />
+                    <option name="language" value="java" />
+                  </SymbolRecordBean>
+                  <SymbolRecordBean>
+                    <option name="name" value="additionalneeds" />
+                    <option name="kind" value="VARIABLE" />
+                    <option name="filePath" value="$PROJECT_DIR$/AutomationQA/RestAPIDEmo/src/main/java/com/baserestassured/Booking.java" />
+                    <option name="startLine" value="4" />
+                    <option name="startCharacter" value="38" />
+                    <option name="endLine" value="4" />
+                    <option name="endCharacter" value="53" />
+                    <option name="language" value="java" />
+                  </SymbolRecordBean>
+                  <SymbolRecordBean>
+                    <option name="name" value="totalprice" />
+                    <option name="kind" value="VARIABLE" />
+                    <option name="filePath" value="$PROJECT_DIR$/AutomationQA/RestAPIDEmo/src/main/java/com/baserestassured/Booking.java" />
+                    <option name="startLine" value="5" />
+                    <option name="startCharacter" value="16" />
+                    <option name="endLine" value="5" />
+                    <option name="endCharacter" value="26" />
+                    <option name="language" value="java" />
+                  </SymbolRecordBean>
+                  <SymbolRecordBean>
+                    <option name="name" value="depositpaid" />
+                    <option name="kind" value="VARIABLE" />
+                    <option name="filePath" value="$PROJECT_DIR$/AutomationQA/RestAPIDEmo/src/main/java/com/baserestassured/Booking.java" />
+                    <option name="startLine" value="6" />
+                    <option name="startCharacter" value="20" />
+                    <option name="endLine" value="6" />
+                    <option name="endCharacter" value="31" />
+                    <option name="language" value="java" />
+                  </SymbolRecordBean>
+                  <SymbolRecordBean>
+                    <option name="name" value="bookingdates" />
+                    <option name="kind" value="VARIABLE" />
+                    <option name="filePath" value="$PROJECT_DIR$/AutomationQA/RestAPIDEmo/src/main/java/com/baserestassured/Booking.java" />
+                    <option name="startLine" value="7" />
+                    <option name="startCharacter" value="25" />
+                    <option name="endLine" value="7" />
+                    <option name="endCharacter" value="37" />
+                    <option name="language" value="java" />
+                  </SymbolRecordBean>
+                  <SymbolRecordBean>
+                    <option name="name" value="Booking" />
+                    <option name="kind" value="CONSTRUCTOR" />
+                    <option name="filePath" value="$PROJECT_DIR$/AutomationQA/RestAPIDEmo/src/main/java/com/baserestassured/Booking.java" />
+                    <option name="startLine" value="9" />
+                    <option name="startCharacter" value="4" />
+                    <option name="endLine" value="16" />
+                    <option name="endCharacter" value="5" />
+                    <option name="language" value="java" />
+                  </SymbolRecordBean>
+                  <SymbolRecordBean>
+                    <option name="name" value="Booking" />
+                    <option name="kind" value="CONSTRUCTOR" />
+                    <option name="filePath" value="$PROJECT_DIR$/AutomationQA/RestAPIDEmo/src/main/java/com/baserestassured/Booking.java" />
+                    <option name="startLine" value="18" />
+                    <option name="startCharacter" value="4" />
+                    <option name="endLine" value="19" />
+                    <option name="endCharacter" value="5" />
+                    <option name="language" value="java" />
+                  </SymbolRecordBean>
+                  <SymbolRecordBean>
+                    <option name="name" value="toString" />
+                    <option name="kind" value="METHOD" />
+                    <option name="filePath" value="$PROJECT_DIR$/AutomationQA/RestAPIDEmo/src/main/java/com/baserestassured/Booking.java" />
+                    <option name="startLine" value="21" />
+                    <option name="startCharacter" value="4" />
+                    <option name="endLine" value="31" />
+                    <option name="endCharacter" value="5" />
+                    <option name="language" value="java" />
+                  </SymbolRecordBean>
+                  <SymbolRecordBean>
+                    <option name="name" value="getFirstname" />
+                    <option name="kind" value="METHOD" />
+                    <option name="filePath" value="$PROJECT_DIR$/AutomationQA/RestAPIDEmo/src/main/java/com/baserestassured/Booking.java" />
+                    <option name="startLine" value="33" />
+                    <option name="startCharacter" value="4" />
+                    <option name="endLine" value="35" />
+                    <option name="endCharacter" value="5" />
+                    <option name="language" value="java" />
+                  </SymbolRecordBean>
+                  <SymbolRecordBean>
+                    <option name="name" value="setFirstname" />
+                    <option name="kind" value="METHOD" />
+                    <option name="filePath" value="$PROJECT_DIR$/AutomationQA/RestAPIDEmo/src/main/java/com/baserestassured/Booking.java" />
+                    <option name="startLine" value="37" />
+                    <option name="startCharacter" value="4" />
+                    <option name="endLine" value="39" />
+                    <option name="endCharacter" value="5" />
+                    <option name="language" value="java" />
+                  </SymbolRecordBean>
+                  <SymbolRecordBean>
+                    <option name="name" value="getLastname" />
+                    <option name="kind" value="METHOD" />
+                    <option name="filePath" value="$PROJECT_DIR$/AutomationQA/RestAPIDEmo/src/main/java/com/baserestassured/Booking.java" />
+                    <option name="startLine" value="41" />
+                    <option name="startCharacter" value="4" />
+                    <option name="endLine" value="43" />
+                    <option name="endCharacter" value="5" />
+                    <option name="language" value="java" />
+                  </SymbolRecordBean>
+                  <SymbolRecordBean>
+                    <option name="name" value="setLastname" />
+                    <option name="kind" value="METHOD" />
+                    <option name="filePath" value="$PROJECT_DIR$/AutomationQA/RestAPIDEmo/src/main/java/com/baserestassured/Booking.java" />
+                    <option name="startLine" value="45" />
+                    <option name="startCharacter" value="4" />
+                    <option name="endLine" value="47" />
+                    <option name="endCharacter" value="5" />
+                    <option name="language" value="java" />
+                  </SymbolRecordBean>
+                  <SymbolRecordBean>
+                    <option name="name" value="getAdditionalneeds" />
+                    <option name="kind" value="METHOD" />
+                    <option name="filePath" value="$PROJECT_DIR$/AutomationQA/RestAPIDEmo/src/main/java/com/baserestassured/Booking.java" />
+                    <option name="startLine" value="49" />
+                    <option name="startCharacter" value="4" />
+                    <option name="endLine" value="51" />
+                    <option name="endCharacter" value="5" />
+                    <option name="language" value="java" />
+                  </SymbolRecordBean>
+                  <SymbolRecordBean>
+                    <option name="name" value="setAdditionalneeds" />
+                    <option name="kind" value="METHOD" />
+                    <option name="filePath" value="$PROJECT_DIR$/AutomationQA/RestAPIDEmo/src/main/java/com/baserestassured/Booking.java" />
+                    <option name="startLine" value="53" />
+                    <option name="startCharacter" value="4" />
+                    <option name="endLine" value="55" />
+                    <option name="endCharacter" value="5" />
+                    <option name="language" value="java" />
+                  </SymbolRecordBean>
+                  <SymbolRecordBean>
+                    <option name="name" value="getTotalprice" />
+                    <option name="kind" value="METHOD" />
+                    <option name="filePath" value="$PROJECT_DIR$/AutomationQA/RestAPIDEmo/src/main/java/com/baserestassured/Booking.java" />
+                    <option name="startLine" value="57" />
+                    <option name="startCharacter" value="4" />
+                    <option name="endLine" value="59" />
+                    <option name="endCharacter" value="5" />
+                    <option name="language" value="java" />
+                  </SymbolRecordBean>
+                  <SymbolRecordBean>
+                    <option name="name" value="setTotalprice" />
+                    <option name="kind" value="METHOD" />
+                    <option name="filePath" value="$PROJECT_DIR$/AutomationQA/RestAPIDEmo/src/main/java/com/baserestassured/Booking.java" />
+                    <option name="startLine" value="61" />
+                    <option name="startCharacter" value="4" />
+                    <option name="endLine" value="63" />
+                    <option name="endCharacter" value="5" />
+                    <option name="language" value="java" />
+                  </SymbolRecordBean>
+                  <SymbolRecordBean>
+                    <option name="name" value="isDepositpaid" />
+                    <option name="kind" value="METHOD" />
+                    <option name="filePath" value="$PROJECT_DIR$/AutomationQA/RestAPIDEmo/src/main/java/com/baserestassured/Booking.java" />
+                    <option name="startLine" value="65" />
+                    <option name="startCharacter" value="4" />
+                    <option name="endLine" value="67" />
+                    <option name="endCharacter" value="5" />
+                    <option name="language" value="java" />
+                  </SymbolRecordBean>
+                  <SymbolRecordBean>
+                    <option name="name" value="setDepositpaid" />
+                    <option name="kind" value="METHOD" />
+                    <option name="filePath" value="$PROJECT_DIR$/AutomationQA/RestAPIDEmo/src/main/java/com/baserestassured/Booking.java" />
+                    <option name="startLine" value="69" />
+                    <option name="startCharacter" value="4" />
+                    <option name="endLine" value="71" />
+                    <option name="endCharacter" value="5" />
+                    <option name="language" value="java" />
+                  </SymbolRecordBean>
+                  <SymbolRecordBean>
+                    <option name="name" value="getBookingdates" />
+                    <option name="kind" value="METHOD" />
+                    <option name="filePath" value="$PROJECT_DIR$/AutomationQA/RestAPIDEmo/src/main/java/com/baserestassured/Booking.java" />
+                    <option name="startLine" value="73" />
+                    <option name="startCharacter" value="4" />
+                    <option name="endLine" value="75" />
+                    <option name="endCharacter" value="5" />
+                    <option name="language" value="java" />
+                  </SymbolRecordBean>
+                  <SymbolRecordBean>
+                    <option name="name" value="setBookingdates" />
+                    <option name="kind" value="METHOD" />
+                    <option name="filePath" value="$PROJECT_DIR$/AutomationQA/RestAPIDEmo/src/main/java/com/baserestassured/Booking.java" />
+                    <option name="startLine" value="77" />
+                    <option name="startCharacter" value="4" />
+                    <option name="endLine" value="79" />
+                    <option name="endCharacter" value="5" />
+                    <option name="language" value="java" />
+                  </SymbolRecordBean>
+                </list>
+              </option>
+            </FileEntry>
+          </value>
+        </entry>
+        <entry key="$PROJECT_DIR$/AutomationQA/RestAPIDEmo/src/main/java/com/baserestassured/Bookingdates.java">
+          <value>
+            <FileEntry>
+              <option name="meta">
+                <FileMeta>
+                  <option name="timeStamp" value="1745398188914" />
+                  <option name="hash" value="-1328139413" />
+                </FileMeta>
+              </option>
+              <option name="records">
+                <list>
+                  <SymbolRecordBean>
+                    <option name="name" value="Bookingdates" />
+                    <option name="kind" value="CLASS" />
+                    <option name="filePath" value="$PROJECT_DIR$/AutomationQA/RestAPIDEmo/src/main/java/com/baserestassured/Bookingdates.java" />
+                    <option name="startLine" value="3" />
+                    <option name="endLine" value="38" />
+                    <option name="endCharacter" value="1" />
+                    <option name="language" value="java" />
+                  </SymbolRecordBean>
+                  <SymbolRecordBean>
+                    <option name="name" value="checkin" />
+                    <option name="kind" value="VARIABLE" />
+                    <option name="filePath" value="$PROJECT_DIR$/AutomationQA/RestAPIDEmo/src/main/java/com/baserestassured/Bookingdates.java" />
+                    <option name="startLine" value="4" />
+                    <option name="startCharacter" value="19" />
+                    <option name="endLine" value="4" />
+                    <option name="endCharacter" value="26" />
+                    <option name="language" value="java" />
+                  </SymbolRecordBean>
+                  <SymbolRecordBean>
+                    <option name="name" value="checkout" />
+                    <option name="kind" value="VARIABLE" />
+                    <option name="filePath" value="$PROJECT_DIR$/AutomationQA/RestAPIDEmo/src/main/java/com/baserestassured/Bookingdates.java" />
+                    <option name="startLine" value="5" />
+                    <option name="startCharacter" value="19" />
+                    <option name="endLine" value="5" />
+                    <option name="endCharacter" value="27" />
+                    <option name="language" value="java" />
+                  </SymbolRecordBean>
+                  <SymbolRecordBean>
+                    <option name="name" value="Bookingdates" />
+                    <option name="kind" value="CONSTRUCTOR" />
+                    <option name="filePath" value="$PROJECT_DIR$/AutomationQA/RestAPIDEmo/src/main/java/com/baserestassured/Bookingdates.java" />
+                    <option name="startLine" value="7" />
+                    <option name="startCharacter" value="4" />
+                    <option name="endLine" value="10" />
+                    <option name="endCharacter" value="5" />
+                    <option name="language" value="java" />
+                  </SymbolRecordBean>
+                  <SymbolRecordBean>
+                    <option name="name" value="Bookingdates" />
+                    <option name="kind" value="CONSTRUCTOR" />
+                    <option name="filePath" value="$PROJECT_DIR$/AutomationQA/RestAPIDEmo/src/main/java/com/baserestassured/Bookingdates.java" />
+                    <option name="startLine" value="12" />
+                    <option name="startCharacter" value="4" />
+                    <option name="endLine" value="13" />
+                    <option name="endCharacter" value="5" />
+                    <option name="language" value="java" />
+                  </SymbolRecordBean>
+                  <SymbolRecordBean>
+                    <option name="name" value="toString" />
+                    <option name="kind" value="METHOD" />
+                    <option name="filePath" value="$PROJECT_DIR$/AutomationQA/RestAPIDEmo/src/main/java/com/baserestassured/Bookingdates.java" />
+                    <option name="startLine" value="15" />
+                    <option name="startCharacter" value="4" />
+                    <option name="endLine" value="21" />
+                    <option name="endCharacter" value="5" />
+                    <option name="language" value="java" />
+                  </SymbolRecordBean>
+                  <SymbolRecordBean>
+                    <option name="name" value="getCheckin" />
+                    <option name="kind" value="METHOD" />
+                    <option name="filePath" value="$PROJECT_DIR$/AutomationQA/RestAPIDEmo/src/main/java/com/baserestassured/Bookingdates.java" />
+                    <option name="startLine" value="23" />
+                    <option name="startCharacter" value="4" />
+                    <option name="endLine" value="25" />
+                    <option name="endCharacter" value="5" />
+                    <option name="language" value="java" />
+                  </SymbolRecordBean>
+                  <SymbolRecordBean>
+                    <option name="name" value="setCheckin" />
+                    <option name="kind" value="METHOD" />
+                    <option name="filePath" value="$PROJECT_DIR$/AutomationQA/RestAPIDEmo/src/main/java/com/baserestassured/Bookingdates.java" />
+                    <option name="startLine" value="27" />
+                    <option name="startCharacter" value="4" />
+                    <option name="endLine" value="29" />
+                    <option name="endCharacter" value="5" />
+                    <option name="language" value="java" />
+                  </SymbolRecordBean>
+                  <SymbolRecordBean>
+                    <option name="name" value="getCheckout" />
+                    <option name="kind" value="METHOD" />
+                    <option name="filePath" value="$PROJECT_DIR$/AutomationQA/RestAPIDEmo/src/main/java/com/baserestassured/Bookingdates.java" />
+                    <option name="startLine" value="31" />
+                    <option name="startCharacter" value="4" />
+                    <option name="endLine" value="33" />
+                    <option name="endCharacter" value="5" />
+                    <option name="language" value="java" />
+                  </SymbolRecordBean>
+                  <SymbolRecordBean>
+                    <option name="name" value="setCheckout" />
+                    <option name="kind" value="METHOD" />
+                    <option name="filePath" value="$PROJECT_DIR$/AutomationQA/RestAPIDEmo/src/main/java/com/baserestassured/Bookingdates.java" />
+                    <option name="startLine" value="35" />
+                    <option name="startCharacter" value="4" />
+                    <option name="endLine" value="37" />
+                    <option name="endCharacter" value="5" />
+                    <option name="language" value="java" />
+                  </SymbolRecordBean>
+                </list>
+              </option>
+            </FileEntry>
+          </value>
+        </entry>
+        <entry key="$PROJECT_DIR$/AutomationQA/RestAPIDEmo/src/test/java/com/restassured/Bookingid.java">
+          <value>
+            <FileEntry>
+              <option name="meta">
+                <FileMeta>
+                  <option name="timeStamp" value="1745398149073" />
+                  <option name="hash" value="661701036" />
+                </FileMeta>
+              </option>
+              <option name="records">
+                <list>
+                  <SymbolRecordBean>
+                    <option name="name" value="Bookingid" />
+                    <option name="kind" value="CLASS" />
+                    <option name="filePath" value="$PROJECT_DIR$/AutomationQA/RestAPIDEmo/src/test/java/com/restassured/Bookingid.java" />
+                    <option name="startLine" value="5" />
+                    <option name="endLine" value="38" />
+                    <option name="endCharacter" value="1" />
+                    <option name="language" value="java" />
+                  </SymbolRecordBean>
+                  <SymbolRecordBean>
+                    <option name="name" value="bookingid" />
+                    <option name="kind" value="VARIABLE" />
+                    <option name="filePath" value="$PROJECT_DIR$/AutomationQA/RestAPIDEmo/src/test/java/com/restassured/Bookingid.java" />
+                    <option name="startLine" value="6" />
+                    <option name="startCharacter" value="16" />
+                    <option name="endLine" value="6" />
+                    <option name="endCharacter" value="25" />
+                    <option name="language" value="java" />
+                  </SymbolRecordBean>
+                  <SymbolRecordBean>
+                    <option name="name" value="booking" />
+                    <option name="kind" value="VARIABLE" />
+                    <option name="filePath" value="$PROJECT_DIR$/AutomationQA/RestAPIDEmo/src/test/java/com/restassured/Bookingid.java" />
+                    <option name="startLine" value="7" />
+                    <option name="startCharacter" value="20" />
+                    <option name="endLine" value="7" />
+                    <option name="endCharacter" value="27" />
+                    <option name="language" value="java" />
+                  </SymbolRecordBean>
+                  <SymbolRecordBean>
+                    <option name="name" value="Bookingid" />
+                    <option name="kind" value="CONSTRUCTOR" />
+                    <option name="filePath" value="$PROJECT_DIR$/AutomationQA/RestAPIDEmo/src/test/java/com/restassured/Bookingid.java" />
+                    <option name="startLine" value="9" />
+                    <option name="startCharacter" value="4" />
+                    <option name="endLine" value="12" />
+                    <option name="endCharacter" value="5" />
+                    <option name="language" value="java" />
+                  </SymbolRecordBean>
+                  <SymbolRecordBean>
+                    <option name="name" value="Bookingid" />
+                    <option name="kind" value="CONSTRUCTOR" />
+                    <option name="filePath" value="$PROJECT_DIR$/AutomationQA/RestAPIDEmo/src/test/java/com/restassured/Bookingid.java" />
+                    <option name="startLine" value="13" />
+                    <option name="startCharacter" value="4" />
+                    <option name="endLine" value="14" />
+                    <option name="endCharacter" value="5" />
+                    <option name="language" value="java" />
+                  </SymbolRecordBean>
+                  <SymbolRecordBean>
+                    <option name="name" value="toString" />
+                    <option name="kind" value="METHOD" />
+                    <option name="filePath" value="$PROJECT_DIR$/AutomationQA/RestAPIDEmo/src/test/java/com/restassured/Bookingid.java" />
+                    <option name="startLine" value="15" />
+                    <option name="startCharacter" value="4" />
+                    <option name="endLine" value="21" />
+                    <option name="endCharacter" value="5" />
+                    <option name="language" value="java" />
+                  </SymbolRecordBean>
+                  <SymbolRecordBean>
+                    <option name="name" value="getBookingid" />
+                    <option name="kind" value="METHOD" />
+                    <option name="filePath" value="$PROJECT_DIR$/AutomationQA/RestAPIDEmo/src/test/java/com/restassured/Bookingid.java" />
+                    <option name="startLine" value="23" />
+                    <option name="startCharacter" value="4" />
+                    <option name="endLine" value="25" />
+                    <option name="endCharacter" value="5" />
+                    <option name="language" value="java" />
+                  </SymbolRecordBean>
+                  <SymbolRecordBean>
+                    <option name="name" value="setBookingid" />
+                    <option name="kind" value="METHOD" />
+                    <option name="filePath" value="$PROJECT_DIR$/AutomationQA/RestAPIDEmo/src/test/java/com/restassured/Bookingid.java" />
+                    <option name="startLine" value="27" />
+                    <option name="startCharacter" value="4" />
+                    <option name="endLine" value="29" />
+                    <option name="endCharacter" value="5" />
+                    <option name="language" value="java" />
+                  </SymbolRecordBean>
+                  <SymbolRecordBean>
+                    <option name="name" value="getBooking" />
+                    <option name="kind" value="METHOD" />
+                    <option name="filePath" value="$PROJECT_DIR$/AutomationQA/RestAPIDEmo/src/test/java/com/restassured/Bookingid.java" />
+                    <option name="startLine" value="31" />
+                    <option name="startCharacter" value="4" />
+                    <option name="endLine" value="33" />
+                    <option name="endCharacter" value="5" />
+                    <option name="language" value="java" />
+                  </SymbolRecordBean>
+                  <SymbolRecordBean>
+                    <option name="name" value="setBooking" />
+                    <option name="kind" value="METHOD" />
+                    <option name="filePath" value="$PROJECT_DIR$/AutomationQA/RestAPIDEmo/src/test/java/com/restassured/Bookingid.java" />
+                    <option name="startLine" value="35" />
+                    <option name="startCharacter" value="4" />
+                    <option name="endLine" value="37" />
+                    <option name="endCharacter" value="5" />
+                    <option name="language" value="java" />
+                  </SymbolRecordBean>
+                </list>
+              </option>
+            </FileEntry>
+          </value>
+        </entry>
+        <entry key="$PROJECT_DIR$/AutomationQA/RestAPIDEmo/src/test/java/com/restassured/CreateBooking.java">
+          <value>
+            <FileEntry>
+              <option name="meta">
+                <FileMeta>
+                  <option name="timeStamp" value="1745399999945" />
+                  <option name="hash" value="367431666" />
+                </FileMeta>
+              </option>
+              <option name="records">
+                <list>
+                  <SymbolRecordBean>
+                    <option name="name" value="CreateBooking" />
+                    <option name="kind" value="CLASS" />
+                    <option name="filePath" value="$PROJECT_DIR$/AutomationQA/RestAPIDEmo/src/test/java/com/restassured/CreateBooking.java" />
+                    <option name="startLine" value="14" />
+                    <option name="endLine" value="94" />
+                    <option name="endCharacter" value="1" />
+                    <option name="language" value="java" />
+                  </SymbolRecordBean>
+                  <SymbolRecordBean>
+                    <option name="name" value="createBooking" />
+                    <option name="kind" value="METHOD" />
+                    <option name="filePath" value="$PROJECT_DIR$/AutomationQA/RestAPIDEmo/src/test/java/com/restassured/CreateBooking.java" />
+                    <option name="startLine" value="16" />
+                    <option name="startCharacter" value="4" />
+                    <option name="endLine" value="46" />
+                    <option name="endCharacter" value="5" />
+                    <option name="language" value="java" />
+                  </SymbolRecordBean>
+                  <SymbolRecordBean>
+                    <option name="name" value="response" />
+                    <option name="kind" value="VARIABLE" />
+                    <option name="filePath" value="$PROJECT_DIR$/AutomationQA/RestAPIDEmo/src/test/java/com/restassured/CreateBooking.java" />
+                    <option name="startLine" value="18" />
+                    <option name="startCharacter" value="17" />
+                    <option name="endLine" value="18" />
+                    <option name="endCharacter" value="49" />
+                    <option name="language" value="java" />
+                  </SymbolRecordBean>
+                  <SymbolRecordBean>
+                    <option name="name" value="softassert" />
+                    <option name="kind" value="VARIABLE" />
+                    <option name="filePath" value="$PROJECT_DIR$/AutomationQA/RestAPIDEmo/src/test/java/com/restassured/CreateBooking.java" />
+                    <option name="startLine" value="23" />
+                    <option name="startCharacter" value="19" />
+                    <option name="endLine" value="23" />
+                    <option name="endCharacter" value="48" />
+                    <option name="language" value="java" />
+                  </SymbolRecordBean>
+                  <SymbolRecordBean>
+                    <option name="name" value="actualfirstname" />
+                    <option name="kind" value="VARIABLE" />
+                    <option name="filePath" value="$PROJECT_DIR$/AutomationQA/RestAPIDEmo/src/test/java/com/restassured/CreateBooking.java" />
+                    <option name="startLine" value="24" />
+                    <option name="startCharacter" value="15" />
+                    <option name="endLine" value="24" />
+                    <option name="endCharacter" value="82" />
+                    <option name="language" value="java" />
+                  </SymbolRecordBean>
+                  <SymbolRecordBean>
+                    <option name="name" value="actuallastname" />
+                    <option name="kind" value="VARIABLE" />
+                    <option name="filePath" value="$PROJECT_DIR$/AutomationQA/RestAPIDEmo/src/test/java/com/restassured/CreateBooking.java" />
+                    <option name="startLine" value="27" />
+                    <option name="startCharacter" value="15" />
+                    <option name="endLine" value="27" />
+                    <option name="endCharacter" value="80" />
+                    <option name="language" value="java" />
+                  </SymbolRecordBean>
+                  <SymbolRecordBean>
+                    <option name="name" value="price" />
+                    <option name="kind" value="VARIABLE" />
+                    <option name="filePath" value="$PROJECT_DIR$/AutomationQA/RestAPIDEmo/src/test/java/com/restassured/CreateBooking.java" />
+                    <option name="startLine" value="30" />
+                    <option name="startCharacter" value="12" />
+                    <option name="endLine" value="30" />
+                    <option name="endCharacter" value="67" />
+                    <option name="language" value="java" />
+                  </SymbolRecordBean>
+                  <SymbolRecordBean>
+                    <option name="name" value="depositprice" />
+                    <option name="kind" value="VARIABLE" />
+                    <option name="filePath" value="$PROJECT_DIR$/AutomationQA/RestAPIDEmo/src/test/java/com/restassured/CreateBooking.java" />
+                    <option name="startLine" value="33" />
+                    <option name="startCharacter" value="16" />
+                    <option name="endLine" value="33" />
+                    <option name="endCharacter" value="83" />
+                    <option name="language" value="java" />
+                  </SymbolRecordBean>
+                  <SymbolRecordBean>
+                    <option name="name" value="actualcheckin" />
+                    <option name="kind" value="VARIABLE" />
+                    <option name="filePath" value="$PROJECT_DIR$/AutomationQA/RestAPIDEmo/src/test/java/com/restassured/CreateBooking.java" />
+                    <option name="startLine" value="36" />
+                    <option name="startCharacter" value="15" />
+                    <option name="endLine" value="36" />
+                    <option name="endCharacter" value="92" />
+                    <option name="language" value="java" />
+                  </SymbolRecordBean>
+                  <SymbolRecordBean>
+                    <option name="name" value="actualcheckout" />
+                    <option name="kind" value="VARIABLE" />
+                    <option name="filePath" value="$PROJECT_DIR$/AutomationQA/RestAPIDEmo/src/test/java/com/restassured/CreateBooking.java" />
+                    <option name="startLine" value="39" />
+                    <option name="startCharacter" value="15" />
+                    <option name="endLine" value="39" />
+                    <option name="endCharacter" value="94" />
+                    <option name="language" value="java" />
+                  </SymbolRecordBean>
+                  <SymbolRecordBean>
+                    <option name="name" value="actualadditionalneeds" />
+                    <option name="kind" value="VARIABLE" />
+                    <option name="filePath" value="$PROJECT_DIR$/AutomationQA/RestAPIDEmo/src/test/java/com/restassured/CreateBooking.java" />
+                    <option name="startLine" value="42" />
+                    <option name="startCharacter" value="15" />
+                    <option name="endLine" value="42" />
+                    <option name="endCharacter" value="95" />
+                    <option name="language" value="java" />
+                  </SymbolRecordBean>
+                  <SymbolRecordBean>
+                    <option name="name" value="createBookingWithPojoTest" />
+                    <option name="kind" value="METHOD" />
+                    <option name="filePath" value="$PROJECT_DIR$/AutomationQA/RestAPIDEmo/src/test/java/com/restassured/CreateBooking.java" />
+                    <option name="startLine" value="48" />
+                    <option name="startCharacter" value="4" />
+                    <option name="endLine" value="92" />
+                    <option name="endCharacter" value="5" />
+                    <option name="language" value="java" />
+                  </SymbolRecordBean>
+                  <SymbolRecordBean>
+                    <option name="name" value="bookingdates" />
+                    <option name="kind" value="VARIABLE" />
+                    <option name="filePath" value="$PROJECT_DIR$/AutomationQA/RestAPIDEmo/src/test/java/com/restassured/CreateBooking.java" />
+                    <option name="startLine" value="52" />
+                    <option name="startCharacter" value="21" />
+                    <option name="endLine" value="52" />
+                    <option name="endCharacter" value="79" />
+                    <option name="language" value="java" />
+                  </SymbolRecordBean>
+                  <SymbolRecordBean>
+                    <option name="name" value="booking" />
+                    <option name="kind" value="VARIABLE" />
+                    <option name="filePath" value="$PROJECT_DIR$/AutomationQA/RestAPIDEmo/src/test/java/com/restassured/CreateBooking.java" />
+                    <option name="startLine" value="53" />
+                    <option name="startCharacter" value="16" />
+                    <option name="endLine" value="53" />
+                    <option name="endCharacter" value="88" />
+                    <option name="language" value="java" />
+                  </SymbolRecordBean>
+                  <SymbolRecordBean>
+                    <option name="name" value="response" />
+                    <option name="kind" value="VARIABLE" />
+                    <option name="filePath" value="$PROJECT_DIR$/AutomationQA/RestAPIDEmo/src/test/java/com/restassured/CreateBooking.java" />
+                    <option name="startLine" value="56" />
+                    <option name="startCharacter" value="17" />
+                    <option name="endLine" value="57" />
+                    <option name="endCharacter" value="41" />
+                    <option name="language" value="java" />
+                  </SymbolRecordBean>
+                  <SymbolRecordBean>
+                    <option name="name" value="bookingid" />
+                    <option name="kind" value="VARIABLE" />
+                    <option name="filePath" value="$PROJECT_DIR$/AutomationQA/RestAPIDEmo/src/test/java/com/restassured/CreateBooking.java" />
+                    <option name="startLine" value="59" />
+                    <option name="startCharacter" value="18" />
+                    <option name="endLine" value="59" />
+                    <option name="endCharacter" value="58" />
+                    <option name="language" value="java" />
+                  </SymbolRecordBean>
+                </list>
+              </option>
+            </FileEntry>
+          </value>
+        </entry>
+        <entry key="$PROJECT_DIR$/AutomationQA/RestAPIDEmo/src/test/java/com/restassured/DeleteBooking.java">
+          <value>
+            <FileEntry>
+              <option name="meta">
+                <FileMeta>
+                  <option name="timeStamp" value="1745241114720" />
+                  <option name="hash" value="-144814327" />
+                </FileMeta>
+              </option>
+              <option name="records">
+                <list>
+                  <SymbolRecordBean>
+                    <option name="name" value="DeleteBooking" />
+                    <option name="kind" value="CLASS" />
+                    <option name="filePath" value="$PROJECT_DIR$/AutomationQA/RestAPIDEmo/src/test/java/com/restassured/DeleteBooking.java" />
+                    <option name="startLine" value="10" />
+                    <option name="endLine" value="34" />
+                    <option name="endCharacter" value="1" />
+                    <option name="language" value="java" />
+                  </SymbolRecordBean>
+                  <SymbolRecordBean>
+                    <option name="name" value="DeleteBooking" />
+                    <option name="kind" value="METHOD" />
+                    <option name="filePath" value="$PROJECT_DIR$/AutomationQA/RestAPIDEmo/src/test/java/com/restassured/DeleteBooking.java" />
+                    <option name="startLine" value="11" />
+                    <option name="startCharacter" value="4" />
+                    <option name="endLine" value="32" />
+                    <option name="endCharacter" value="5" />
+                    <option name="language" value="java" />
+                  </SymbolRecordBean>
+                  <SymbolRecordBean>
+                    <option name="name" value="responseCreate" />
+                    <option name="kind" value="VARIABLE" />
+                    <option name="filePath" value="$PROJECT_DIR$/AutomationQA/RestAPIDEmo/src/test/java/com/restassured/DeleteBooking.java" />
+                    <option name="startLine" value="14" />
+                    <option name="startCharacter" value="17" />
+                    <option name="endLine" value="14" />
+                    <option name="endCharacter" value="55" />
+                    <option name="language" value="java" />
+                  </SymbolRecordBean>
+                  <SymbolRecordBean>
+                    <option name="name" value="bookingid" />
+                    <option name="kind" value="VARIABLE" />
+                    <option name="filePath" value="$PROJECT_DIR$/AutomationQA/RestAPIDEmo/src/test/java/com/restassured/DeleteBooking.java" />
+                    <option name="startLine" value="17" />
+                    <option name="startCharacter" value="12" />
+                    <option name="endLine" value="17" />
+                    <option name="endCharacter" value="69" />
+                    <option name="language" value="java" />
+                  </SymbolRecordBean>
+                  <SymbolRecordBean>
+                    <option name="name" value="responseDelete" />
+                    <option name="kind" value="VARIABLE" />
+                    <option name="filePath" value="$PROJECT_DIR$/AutomationQA/RestAPIDEmo/src/test/java/com/restassured/DeleteBooking.java" />
+                    <option name="startLine" value="20" />
+                    <option name="startCharacter" value="17" />
+                    <option name="endLine" value="20" />
+                    <option name="endCharacter" value="167" />
+                    <option name="language" value="java" />
+                  </SymbolRecordBean>
+                  <SymbolRecordBean>
+                    <option name="name" value="response" />
+                    <option name="kind" value="VARIABLE" />
+                    <option name="filePath" value="$PROJECT_DIR$/AutomationQA/RestAPIDEmo/src/test/java/com/restassured/DeleteBooking.java" />
+                    <option name="startLine" value="27" />
+                    <option name="startCharacter" value="17" />
+                    <option name="endLine" value="27" />
+                    <option name="endCharacter" value="79" />
+                    <option name="language" value="java" />
+                  </SymbolRecordBean>
+                </list>
+              </option>
+            </FileEntry>
+          </value>
+        </entry>
+        <entry key="$PROJECT_DIR$/AutomationQA/RestAPIDEmo/src/test/java/com/restassured/GetBooking.java">
+          <value>
+            <FileEntry>
+              <option name="meta">
+                <FileMeta>
+                  <option name="timeStamp" value="1745327758691" />
+                  <option name="hash" value="1869585272" />
+                </FileMeta>
+              </option>
+              <option name="records">
+                <list>
+                  <SymbolRecordBean>
+                    <option name="name" value="GetBooking" />
+                    <option name="kind" value="CLASS" />
+                    <option name="filePath" value="$PROJECT_DIR$/AutomationQA/RestAPIDEmo/src/test/java/com/restassured/GetBooking.java" />
+                    <option name="startLine" value="12" />
+                    <option name="endLine" value="61" />
+                    <option name="endCharacter" value="1" />
+                    <option name="language" value="java" />
+                  </SymbolRecordBean>
+                  <SymbolRecordBean>
+                    <option name="name" value="getBooking" />
+                    <option name="kind" value="METHOD" />
+                    <option name="filePath" value="$PROJECT_DIR$/AutomationQA/RestAPIDEmo/src/test/java/com/restassured/GetBooking.java" />
+                    <option name="startLine" value="14" />
+                    <option name="startCharacter" value="4" />
+                    <option name="endLine" value="60" />
+                    <option name="endCharacter" value="5" />
+                    <option name="language" value="java" />
+                  </SymbolRecordBean>
+                  <SymbolRecordBean>
+                    <option name="name" value="response" />
+                    <option name="kind" value="VARIABLE" />
+                    <option name="filePath" value="$PROJECT_DIR$/AutomationQA/RestAPIDEmo/src/test/java/com/restassured/GetBooking.java" />
+                    <option name="startLine" value="30" />
+                    <option name="startCharacter" value="17" />
+                    <option name="endLine" value="30" />
+                    <option name="endCharacter" value="67" />
+                    <option name="language" value="java" />
+                  </SymbolRecordBean>
+                </list>
+              </option>
+            </FileEntry>
+          </value>
+        </entry>
+        <entry key="$PROJECT_DIR$/AutomationQA/RestAPIDEmo/src/test/java/com/restassured/GetBookingIdsTest.java">
+          <value>
+            <FileEntry>
+              <option name="meta">
+                <FileMeta>
+                  <option name="timeStamp" value="1745334152404" />
+                  <option name="hash" value="1429150306" />
+                </FileMeta>
+              </option>
+              <option name="records">
+                <list>
+                  <SymbolRecordBean>
+                    <option name="name" value="GetBookingIdsTest" />
+                    <option name="kind" value="CLASS" />
+                    <option name="filePath" value="$PROJECT_DIR$/AutomationQA/RestAPIDEmo/src/test/java/com/restassured/GetBookingIdsTest.java" />
+                    <option name="startLine" value="16" />
+                    <option name="endLine" value="124" />
+                    <option name="endCharacter" value="5" />
+                    <option name="language" value="java" />
+                  </SymbolRecordBean>
+                  <SymbolRecordBean>
+                    <option name="name" value="getBeforeTest" />
+                    <option name="kind" value="METHOD" />
+                    <option name="filePath" value="$PROJECT_DIR$/AutomationQA/RestAPIDEmo/src/test/java/com/restassured/GetBookingIdsTest.java" />
+                    <option name="startLine" value="17" />
+                    <option name="startCharacter" value="4" />
+                    <option name="endLine" value="20" />
+                    <option name="endCharacter" value="5" />
+                    <option name="language" value="java" />
+                  </SymbolRecordBean>
+                  <SymbolRecordBean>
+                    <option name="name" value="getBookingIdsWithoutFilterTest" />
+                    <option name="kind" value="METHOD" />
+                    <option name="filePath" value="$PROJECT_DIR$/AutomationQA/RestAPIDEmo/src/test/java/com/restassured/GetBookingIdsTest.java" />
+                    <option name="startLine" value="22" />
+                    <option name="startCharacter" value="4" />
+                    <option name="endLine" value="37" />
+                    <option name="endCharacter" value="5" />
+                    <option name="language" value="java" />
+                  </SymbolRecordBean>
+                  <SymbolRecordBean>
+                    <option name="name" value="response" />
+                    <option name="kind" value="VARIABLE" />
+                    <option name="filePath" value="$PROJECT_DIR$/AutomationQA/RestAPIDEmo/src/test/java/com/restassured/GetBookingIdsTest.java" />
+                    <option name="startLine" value="26" />
+                    <option name="startCharacter" value="17" />
+                    <option name="endLine" value="26" />
+                    <option name="endCharacter" value="67" />
+                    <option name="language" value="java" />
+                  </SymbolRecordBean>
+                  <SymbolRecordBean>
+                    <option name="name" value="bookingIds" />
+                    <option name="kind" value="VARIABLE" />
+                    <option name="filePath" value="$PROJECT_DIR$/AutomationQA/RestAPIDEmo/src/test/java/com/restassured/GetBookingIdsTest.java" />
+                    <option name="startLine" value="33" />
+                    <option name="startCharacter" value="22" />
+                    <option name="endLine" value="33" />
+                    <option name="endCharacter" value="75" />
+                    <option name="language" value="java" />
+                  </SymbolRecordBean>
+                  <SymbolRecordBean>
+                    <option name="name" value="getBookingInfo" />
+                    <option name="kind" value="METHOD" />
+                    <option name="filePath" value="$PROJECT_DIR$/AutomationQA/RestAPIDEmo/src/test/java/com/restassured/GetBookingIdsTest.java" />
+                    <option name="startLine" value="39" />
+                    <option name="startCharacter" value="4" />
+                    <option name="endLine" value="80" />
+                    <option name="endCharacter" value="5" />
+                    <option name="language" value="java" />
+                  </SymbolRecordBean>
+                  <SymbolRecordBean>
+                    <option name="name" value="response" />
+                    <option name="kind" value="VARIABLE" />
+                    <option name="filePath" value="$PROJECT_DIR$/AutomationQA/RestAPIDEmo/src/test/java/com/restassured/GetBookingIdsTest.java" />
+                    <option name="startLine" value="44" />
+                    <option name="startCharacter" value="17" />
+                    <option name="endLine" value="44" />
+                    <option name="endCharacter" value="79" />
+                    <option name="language" value="java" />
+                  </SymbolRecordBean>
+                  <SymbolRecordBean>
+                    <option name="name" value="resFname" />
+                    <option name="kind" value="VARIABLE" />
+                    <option name="filePath" value="$PROJECT_DIR$/AutomationQA/RestAPIDEmo/src/test/java/com/restassured/GetBookingIdsTest.java" />
+                    <option name="startLine" value="50" />
+                    <option name="startCharacter" value="15" />
+                    <option name="endLine" value="50" />
+                    <option name="endCharacter" value="68" />
+                    <option name="language" value="java" />
+                  </SymbolRecordBean>
+                  <SymbolRecordBean>
+                    <option name="name" value="resLname" />
+                    <option name="kind" value="VARIABLE" />
+                    <option name="filePath" value="$PROJECT_DIR$/AutomationQA/RestAPIDEmo/src/test/java/com/restassured/GetBookingIdsTest.java" />
+                    <option name="startLine" value="51" />
+                    <option name="startCharacter" value="15" />
+                    <option name="endLine" value="51" />
+                    <option name="endCharacter" value="66" />
+                    <option name="language" value="java" />
+                  </SymbolRecordBean>
+                  <SymbolRecordBean>
+                    <option name="name" value="softassert" />
+                    <option name="kind" value="VARIABLE" />
+                    <option name="filePath" value="$PROJECT_DIR$/AutomationQA/RestAPIDEmo/src/test/java/com/restassured/GetBookingIdsTest.java" />
+                    <option name="startLine" value="56" />
+                    <option name="startCharacter" value="19" />
+                    <option name="endLine" value="56" />
+                    <option name="endCharacter" value="48" />
+                    <option name="language" value="java" />
+                  </SymbolRecordBean>
+                  <SymbolRecordBean>
+                    <option name="name" value="actualfirstname" />
+                    <option name="kind" value="VARIABLE" />
+                    <option name="filePath" value="$PROJECT_DIR$/AutomationQA/RestAPIDEmo/src/test/java/com/restassured/GetBookingIdsTest.java" />
+                    <option name="startLine" value="57" />
+                    <option name="startCharacter" value="15" />
+                    <option name="endLine" value="57" />
+                    <option name="endCharacter" value="74" />
+                    <option name="language" value="java" />
+                  </SymbolRecordBean>
+                  <SymbolRecordBean>
+                    <option name="name" value="actuallastname" />
+                    <option name="kind" value="VARIABLE" />
+                    <option name="filePath" value="$PROJECT_DIR$/AutomationQA/RestAPIDEmo/src/test/java/com/restassured/GetBookingIdsTest.java" />
+                    <option name="startLine" value="60" />
+                    <option name="startCharacter" value="15" />
+                    <option name="endLine" value="60" />
+                    <option name="endCharacter" value="72" />
+                    <option name="language" value="java" />
+                  </SymbolRecordBean>
+                  <SymbolRecordBean>
+                    <option name="name" value="price" />
+                    <option name="kind" value="VARIABLE" />
+                    <option name="filePath" value="$PROJECT_DIR$/AutomationQA/RestAPIDEmo/src/test/java/com/restassured/GetBookingIdsTest.java" />
+                    <option name="startLine" value="63" />
+                    <option name="startCharacter" value="12" />
+                    <option name="endLine" value="63" />
+                    <option name="endCharacter" value="59" />
+                    <option name="language" value="java" />
+                  </SymbolRecordBean>
+                  <SymbolRecordBean>
+                    <option name="name" value="depositprice" />
+                    <option name="kind" value="VARIABLE" />
+                    <option name="filePath" value="$PROJECT_DIR$/AutomationQA/RestAPIDEmo/src/test/java/com/restassured/GetBookingIdsTest.java" />
+                    <option name="startLine" value="66" />
+                    <option name="startCharacter" value="16" />
+                    <option name="endLine" value="66" />
+                    <option name="endCharacter" value="75" />
+                    <option name="language" value="java" />
+                  </SymbolRecordBean>
+                  <SymbolRecordBean>
+                    <option name="name" value="actualcheckin" />
+                    <option name="kind" value="VARIABLE" />
+                    <option name="filePath" value="$PROJECT_DIR$/AutomationQA/RestAPIDEmo/src/test/java/com/restassured/GetBookingIdsTest.java" />
+                    <option name="startLine" value="69" />
+                    <option name="startCharacter" value="15" />
+                    <option name="endLine" value="69" />
+                    <option name="endCharacter" value="84" />
+                    <option name="language" value="java" />
+                  </SymbolRecordBean>
+                  <SymbolRecordBean>
+                    <option name="name" value="actualcheckout" />
+                    <option name="kind" value="VARIABLE" />
+                    <option name="filePath" value="$PROJECT_DIR$/AutomationQA/RestAPIDEmo/src/test/java/com/restassured/GetBookingIdsTest.java" />
+                    <option name="startLine" value="72" />
+                    <option name="startCharacter" value="15" />
+                    <option name="endLine" value="72" />
+                    <option name="endCharacter" value="86" />
+                    <option name="language" value="java" />
+                  </SymbolRecordBean>
+                  <SymbolRecordBean>
+                    <option name="name" value="actualadditionalneeds" />
+                    <option name="kind" value="VARIABLE" />
+                    <option name="filePath" value="$PROJECT_DIR$/AutomationQA/RestAPIDEmo/src/test/java/com/restassured/GetBookingIdsTest.java" />
+                    <option name="startLine" value="75" />
+                    <option name="startCharacter" value="15" />
+                    <option name="endLine" value="75" />
+                    <option name="endCharacter" value="87" />
+                    <option name="language" value="java" />
+                  </SymbolRecordBean>
+                  <SymbolRecordBean>
+                    <option name="name" value="getBookingXMLTest" />
+                    <option name="kind" value="METHOD" />
+                    <option name="filePath" value="$PROJECT_DIR$/AutomationQA/RestAPIDEmo/src/test/java/com/restassured/GetBookingIdsTest.java" />
+                    <option name="startLine" value="81" />
+                    <option name="startCharacter" value="4" />
+                    <option name="endLine" value="123" />
+                    <option name="endCharacter" value="9" />
+                    <option name="language" value="java" />
+                  </SymbolRecordBean>
+                  <SymbolRecordBean>
+                    <option name="name" value="responseCreate" />
+                    <option name="kind" value="VARIABLE" />
+                    <option name="filePath" value="$PROJECT_DIR$/AutomationQA/RestAPIDEmo/src/test/java/com/restassured/GetBookingIdsTest.java" />
+                    <option name="startLine" value="84" />
+                    <option name="startCharacter" value="17" />
+                    <option name="endLine" value="84" />
+                    <option name="endCharacter" value="55" />
+                    <option name="language" value="java" />
+                  </SymbolRecordBean>
+                  <SymbolRecordBean>
+                    <option name="name" value="xml" />
+                    <option name="kind" value="VARIABLE" />
+                    <option name="filePath" value="$PROJECT_DIR$/AutomationQA/RestAPIDEmo/src/test/java/com/restassured/GetBookingIdsTest.java" />
+                    <option name="startLine" value="91" />
+                    <option name="startCharacter" value="15" />
+                    <option name="endLine" value="91" />
+                    <option name="endCharacter" value="59" />
+                    <option name="language" value="java" />
+                  </SymbolRecordBean>
+                  <SymbolRecordBean>
+                    <option name="name" value="response" />
+                    <option name="kind" value="VARIABLE" />
+                    <option name="filePath" value="$PROJECT_DIR$/AutomationQA/RestAPIDEmo/src/test/java/com/restassured/GetBookingIdsTest.java" />
+                    <option name="startLine" value="93" />
+                    <option name="startCharacter" value="17" />
+                    <option name="endLine" value="93" />
+                    <option name="endCharacter" value="79" />
+                    <option name="language" value="java" />
+                  </SymbolRecordBean>
+                  <SymbolRecordBean>
+                    <option name="name" value="softassert" />
+                    <option name="kind" value="VARIABLE" />
+                    <option name="filePath" value="$PROJECT_DIR$/AutomationQA/RestAPIDEmo/src/test/java/com/restassured/GetBookingIdsTest.java" />
+                    <option name="startLine" value="99" />
+                    <option name="startCharacter" value="19" />
+                    <option name="endLine" value="99" />
+                    <option name="endCharacter" value="48" />
+                    <option name="language" value="java" />
+                  </SymbolRecordBean>
+                  <SymbolRecordBean>
+                    <option name="name" value="actualfirstname" />
+                    <option name="kind" value="VARIABLE" />
+                    <option name="filePath" value="$PROJECT_DIR$/AutomationQA/RestAPIDEmo/src/test/java/com/restassured/GetBookingIdsTest.java" />
+                    <option name="startLine" value="100" />
+                    <option name="startCharacter" value="15" />
+                    <option name="endLine" value="100" />
+                    <option name="endCharacter" value="81" />
+                    <option name="language" value="java" />
+                  </SymbolRecordBean>
+                  <SymbolRecordBean>
+                    <option name="name" value="actuallastname" />
+                    <option name="kind" value="VARIABLE" />
+                    <option name="filePath" value="$PROJECT_DIR$/AutomationQA/RestAPIDEmo/src/test/java/com/restassured/GetBookingIdsTest.java" />
+                    <option name="startLine" value="103" />
+                    <option name="startCharacter" value="15" />
+                    <option name="endLine" value="103" />
+                    <option name="endCharacter" value="79" />
+                    <option name="language" value="java" />
+                  </SymbolRecordBean>
+                  <SymbolRecordBean>
+                    <option name="name" value="price" />
+                    <option name="kind" value="VARIABLE" />
+                    <option name="filePath" value="$PROJECT_DIR$/AutomationQA/RestAPIDEmo/src/test/java/com/restassured/GetBookingIdsTest.java" />
+                    <option name="startLine" value="106" />
+                    <option name="startCharacter" value="12" />
+                    <option name="endLine" value="106" />
+                    <option name="endCharacter" value="66" />
+                    <option name="language" value="java" />
+                  </SymbolRecordBean>
+                  <SymbolRecordBean>
+                    <option name="name" value="depositprice" />
+                    <option name="kind" value="VARIABLE" />
+                    <option name="filePath" value="$PROJECT_DIR$/AutomationQA/RestAPIDEmo/src/test/java/com/restassured/GetBookingIdsTest.java" />
+                    <option name="startLine" value="109" />
+                    <option name="startCharacter" value="16" />
+                    <option name="endLine" value="109" />
+                    <option name="endCharacter" value="82" />
+                    <option name="language" value="java" />
+                  </SymbolRecordBean>
+                  <SymbolRecordBean>
+                    <option name="name" value="actualcheckin" />
+                    <option name="kind" value="VARIABLE" />
+                    <option name="filePath" value="$PROJECT_DIR$/AutomationQA/RestAPIDEmo/src/test/java/com/restassured/GetBookingIdsTest.java" />
+                    <option name="startLine" value="112" />
+                    <option name="startCharacter" value="15" />
+                    <option name="endLine" value="112" />
+                    <option name="endCharacter" value="91" />
+                    <option name="language" value="java" />
+                  </SymbolRecordBean>
+                  <SymbolRecordBean>
+                    <option name="name" value="actualcheckout" />
+                    <option name="kind" value="VARIABLE" />
+                    <option name="filePath" value="$PROJECT_DIR$/AutomationQA/RestAPIDEmo/src/test/java/com/restassured/GetBookingIdsTest.java" />
+                    <option name="startLine" value="115" />
+                    <option name="startCharacter" value="15" />
+                    <option name="endLine" value="115" />
+                    <option name="endCharacter" value="93" />
+                    <option name="language" value="java" />
+                  </SymbolRecordBean>
+                  <SymbolRecordBean>
+                    <option name="name" value="actualadditionalneeds" />
+                    <option name="kind" value="VARIABLE" />
+                    <option name="filePath" value="$PROJECT_DIR$/AutomationQA/RestAPIDEmo/src/test/java/com/restassured/GetBookingIdsTest.java" />
+                    <option name="startLine" value="118" />
+                    <option name="startCharacter" value="15" />
+                    <option name="endLine" value="118" />
+                    <option name="endCharacter" value="94" />
+                    <option name="language" value="java" />
+                  </SymbolRecordBean>
+                </list>
+              </option>
+            </FileEntry>
+          </value>
+        </entry>
+        <entry key="$PROJECT_DIR$/AutomationQA/RestAPIDEmo/src/test/java/com/restassured/HealthCheckTest.java">
+          <value>
+            <FileEntry>
+              <option name="meta">
+                <FileMeta>
+                  <option name="timeStamp" value="1745331757732" />
+                  <option name="hash" value="-1759674816" />
+                </FileMeta>
+              </option>
+              <option name="records">
+                <list>
+                  <SymbolRecordBean>
+                    <option name="name" value="HealthCheckTest" />
+                    <option name="kind" value="CLASS" />
+                    <option name="filePath" value="$PROJECT_DIR$/AutomationQA/RestAPIDEmo/src/test/java/com/restassured/HealthCheckTest.java" />
+                    <option name="startLine" value="13" />
+                    <option name="endLine" value="51" />
+                    <option name="endCharacter" value="1" />
+                    <option name="language" value="java" />
+                  </SymbolRecordBean>
+                  <SymbolRecordBean>
+                    <option name="name" value="HealthCheckTest" />
+                    <option name="kind" value="METHOD" />
+                    <option name="filePath" value="$PROJECT_DIR$/AutomationQA/RestAPIDEmo/src/test/java/com/restassured/HealthCheckTest.java" />
+                    <option name="startLine" value="14" />
+                    <option name="startCharacter" value="4" />
+                    <option name="endLine" value="24" />
+                    <option name="endCharacter" value="5" />
+                    <option name="language" value="java" />
+                  </SymbolRecordBean>
+                  <SymbolRecordBean>
+                    <option name="name" value="HeaderAmdCookiesTest" />
+                    <option name="kind" value="METHOD" />
+                    <option name="filePath" value="$PROJECT_DIR$/AutomationQA/RestAPIDEmo/src/test/java/com/restassured/HealthCheckTest.java" />
+                    <option name="startLine" value="26" />
+                    <option name="startCharacter" value="4" />
+                    <option name="endLine" value="50" />
+                    <option name="endCharacter" value="5" />
+                    <option name="language" value="java" />
+                  </SymbolRecordBean>
+                  <SymbolRecordBean>
+                    <option name="name" value="someHeader" />
+                    <option name="kind" value="VARIABLE" />
+                    <option name="filePath" value="$PROJECT_DIR$/AutomationQA/RestAPIDEmo/src/test/java/com/restassured/HealthCheckTest.java" />
+                    <option name="startLine" value="29" />
+                    <option name="startCharacter" value="15" />
+                    <option name="endLine" value="29" />
+                    <option name="endCharacter" value="64" />
+                    <option name="language" value="java" />
+                  </SymbolRecordBean>
+                  <SymbolRecordBean>
+                    <option name="name" value="someCookie" />
+                    <option name="kind" value="VARIABLE" />
+                    <option name="filePath" value="$PROJECT_DIR$/AutomationQA/RestAPIDEmo/src/test/java/com/restassured/HealthCheckTest.java" />
+                    <option name="startLine" value="31" />
+                    <option name="startCharacter" value="15" />
+                    <option name="endLine" value="31" />
+                    <option name="endCharacter" value="80" />
+                    <option name="language" value="java" />
+                  </SymbolRecordBean>
+                  <SymbolRecordBean>
+                    <option name="name" value="response" />
+                    <option name="kind" value="VARIABLE" />
+                    <option name="filePath" value="$PROJECT_DIR$/AutomationQA/RestAPIDEmo/src/test/java/com/restassured/HealthCheckTest.java" />
+                    <option name="startLine" value="33" />
+                    <option name="startCharacter" value="17" />
+                    <option name="endLine" value="34" />
+                    <option name="endCharacter" value="88" />
+                    <option name="language" value="java" />
+                  </SymbolRecordBean>
+                  <SymbolRecordBean>
+                    <option name="name" value="headers" />
+                    <option name="kind" value="VARIABLE" />
+                    <option name="filePath" value="$PROJECT_DIR$/AutomationQA/RestAPIDEmo/src/test/java/com/restassured/HealthCheckTest.java" />
+                    <option name="startLine" value="37" />
+                    <option name="startCharacter" value="16" />
+                    <option name="endLine" value="37" />
+                    <option name="endCharacter" value="46" />
+                    <option name="language" value="java" />
+                  </SymbolRecordBean>
+                  <SymbolRecordBean>
+                    <option name="name" value="serverHeader1" />
+                    <option name="kind" value="VARIABLE" />
+                    <option name="filePath" value="$PROJECT_DIR$/AutomationQA/RestAPIDEmo/src/test/java/com/restassured/HealthCheckTest.java" />
+                    <option name="startLine" value="40" />
+                    <option name="startCharacter" value="15" />
+                    <option name="endLine" value="40" />
+                    <option name="endCharacter" value="52" />
+                    <option name="language" value="java" />
+                  </SymbolRecordBean>
+                  <SymbolRecordBean>
+                    <option name="name" value="serverHeader2" />
+                    <option name="kind" value="VARIABLE" />
+                    <option name="filePath" value="$PROJECT_DIR$/AutomationQA/RestAPIDEmo/src/test/java/com/restassured/HealthCheckTest.java" />
+                    <option name="startLine" value="42" />
+                    <option name="startCharacter" value="15" />
+                    <option name="endLine" value="42" />
+                    <option name="endCharacter" value="59" />
+                    <option name="language" value="java" />
+                  </SymbolRecordBean>
+                  <SymbolRecordBean>
+                    <option name="name" value="cookies" />
+                    <option name="kind" value="VARIABLE" />
+                    <option name="filePath" value="$PROJECT_DIR$/AutomationQA/RestAPIDEmo/src/test/java/com/restassured/HealthCheckTest.java" />
+                    <option name="startLine" value="46" />
+                    <option name="startCharacter" value="16" />
+                    <option name="endLine" value="46" />
+                    <option name="endCharacter" value="55" />
+                    <option name="language" value="java" />
+                  </SymbolRecordBean>
+                </list>
+              </option>
+            </FileEntry>
+          </value>
+        </entry>
+        <entry key="$PROJECT_DIR$/AutomationQA/RestAPIDEmo/src/test/java/com/restassured/PartialUpdateBooking.java">
+          <value>
+            <FileEntry>
+              <option name="meta">
+                <FileMeta>
+                  <option name="timeStamp" value="1745241489936" />
+                  <option name="hash" value="-777130650" />
+                </FileMeta>
+              </option>
+              <option name="records">
+                <list>
+                  <SymbolRecordBean>
+                    <option name="name" value="PartialUpdateBooking" />
+                    <option name="kind" value="CLASS" />
+                    <option name="filePath" value="$PROJECT_DIR$/AutomationQA/RestAPIDEmo/src/test/java/com/restassured/PartialUpdateBooking.java" />
+                    <option name="startLine" value="11" />
+                    <option name="endLine" value="61" />
+                    <option name="endCharacter" value="1" />
+                    <option name="language" value="java" />
+                  </SymbolRecordBean>
+                  <SymbolRecordBean>
+                    <option name="name" value="partialUpdateBooking" />
+                    <option name="kind" value="METHOD" />
+                    <option name="filePath" value="$PROJECT_DIR$/AutomationQA/RestAPIDEmo/src/test/java/com/restassured/PartialUpdateBooking.java" />
+                    <option name="startLine" value="12" />
+                    <option name="startCharacter" value="4" />
+                    <option name="endLine" value="59" />
+                    <option name="endCharacter" value="5" />
+                    <option name="language" value="java" />
+                  </SymbolRecordBean>
+                  <SymbolRecordBean>
+                    <option name="name" value="responseCreate" />
+                    <option name="kind" value="VARIABLE" />
+                    <option name="filePath" value="$PROJECT_DIR$/AutomationQA/RestAPIDEmo/src/test/java/com/restassured/PartialUpdateBooking.java" />
+                    <option name="startLine" value="16" />
+                    <option name="startCharacter" value="17" />
+                    <option name="endLine" value="16" />
+                    <option name="endCharacter" value="55" />
+                    <option name="language" value="java" />
+                  </SymbolRecordBean>
+                  <SymbolRecordBean>
+                    <option name="name" value="bookingid" />
+                    <option name="kind" value="VARIABLE" />
+                    <option name="filePath" value="$PROJECT_DIR$/AutomationQA/RestAPIDEmo/src/test/java/com/restassured/PartialUpdateBooking.java" />
+                    <option name="startLine" value="19" />
+                    <option name="startCharacter" value="12" />
+                    <option name="endLine" value="19" />
+                    <option name="endCharacter" value="69" />
+                    <option name="language" value="java" />
+                  </SymbolRecordBean>
+                  <SymbolRecordBean>
+                    <option name="name" value="body" />
+                    <option name="kind" value="VARIABLE" />
+                    <option name="filePath" value="$PROJECT_DIR$/AutomationQA/RestAPIDEmo/src/test/java/com/restassured/PartialUpdateBooking.java" />
+                    <option name="startLine" value="22" />
+                    <option name="startCharacter" value="19" />
+                    <option name="endLine" value="22" />
+                    <option name="endCharacter" value="42" />
+                    <option name="language" value="java" />
+                  </SymbolRecordBean>
+                  <SymbolRecordBean>
+                    <option name="name" value="bookingdates" />
+                    <option name="kind" value="VARIABLE" />
+                    <option name="filePath" value="$PROJECT_DIR$/AutomationQA/RestAPIDEmo/src/test/java/com/restassured/PartialUpdateBooking.java" />
+                    <option name="startLine" value="25" />
+                    <option name="startCharacter" value="19" />
+                    <option name="endLine" value="25" />
+                    <option name="endCharacter" value="50" />
+                    <option name="language" value="java" />
+                  </SymbolRecordBean>
+                  <SymbolRecordBean>
+                    <option name="name" value="responseUpdate" />
+                    <option name="kind" value="VARIABLE" />
+                    <option name="filePath" value="$PROJECT_DIR$/AutomationQA/RestAPIDEmo/src/test/java/com/restassured/PartialUpdateBooking.java" />
+                    <option name="startLine" value="31" />
+                    <option name="startCharacter" value="17" />
+                    <option name="endLine" value="31" />
+                    <option name="endCharacter" value="187" />
+                    <option name="language" value="java" />
+                  </SymbolRecordBean>
+                  <SymbolRecordBean>
+                    <option name="name" value="softassert" />
+                    <option name="kind" value="VARIABLE" />
+                    <option name="filePath" value="$PROJECT_DIR$/AutomationQA/RestAPIDEmo/src/test/java/com/restassured/PartialUpdateBooking.java" />
+                    <option name="startLine" value="36" />
+                    <option name="startCharacter" value="19" />
+                    <option name="endLine" value="36" />
+                    <option name="endCharacter" value="48" />
+                    <option name="language" value="java" />
+                  </SymbolRecordBean>
+                  <SymbolRecordBean>
+                    <option name="name" value="actualfirstname" />
+                    <option name="kind" value="VARIABLE" />
+                    <option name="filePath" value="$PROJECT_DIR$/AutomationQA/RestAPIDEmo/src/test/java/com/restassured/PartialUpdateBooking.java" />
+                    <option name="startLine" value="37" />
+                    <option name="startCharacter" value="15" />
+                    <option name="endLine" value="37" />
+                    <option name="endCharacter" value="80" />
+                    <option name="language" value="java" />
+                  </SymbolRecordBean>
+                  <SymbolRecordBean>
+                    <option name="name" value="actuallastname" />
+                    <option name="kind" value="VARIABLE" />
+                    <option name="filePath" value="$PROJECT_DIR$/AutomationQA/RestAPIDEmo/src/test/java/com/restassured/PartialUpdateBooking.java" />
+                    <option name="startLine" value="40" />
+                    <option name="startCharacter" value="15" />
+                    <option name="endLine" value="40" />
+                    <option name="endCharacter" value="78" />
+                    <option name="language" value="java" />
+                  </SymbolRecordBean>
+                  <SymbolRecordBean>
+                    <option name="name" value="price" />
+                    <option name="kind" value="VARIABLE" />
+                    <option name="filePath" value="$PROJECT_DIR$/AutomationQA/RestAPIDEmo/src/test/java/com/restassured/PartialUpdateBooking.java" />
+                    <option name="startLine" value="43" />
+                    <option name="startCharacter" value="12" />
+                    <option name="endLine" value="43" />
+                    <option name="endCharacter" value="65" />
+                    <option name="language" value="java" />
+                  </SymbolRecordBean>
+                  <SymbolRecordBean>
+                    <option name="name" value="depositprice" />
+                    <option name="kind" value="VARIABLE" />
+                    <option name="filePath" value="$PROJECT_DIR$/AutomationQA/RestAPIDEmo/src/test/java/com/restassured/PartialUpdateBooking.java" />
+                    <option name="startLine" value="46" />
+                    <option name="startCharacter" value="16" />
+                    <option name="endLine" value="46" />
+                    <option name="endCharacter" value="81" />
+                    <option name="language" value="java" />
+                  </SymbolRecordBean>
+                  <SymbolRecordBean>
+                    <option name="name" value="actualcheckin" />
+                    <option name="kind" value="VARIABLE" />
+                    <option name="filePath" value="$PROJECT_DIR$/AutomationQA/RestAPIDEmo/src/test/java/com/restassured/PartialUpdateBooking.java" />
+                    <option name="startLine" value="49" />
+                    <option name="startCharacter" value="15" />
+                    <option name="endLine" value="49" />
+                    <option name="endCharacter" value="90" />
+                    <option name="language" value="java" />
+                  </SymbolRecordBean>
+                  <SymbolRecordBean>
+                    <option name="name" value="actualcheckout" />
+                    <option name="kind" value="VARIABLE" />
+                    <option name="filePath" value="$PROJECT_DIR$/AutomationQA/RestAPIDEmo/src/test/java/com/restassured/PartialUpdateBooking.java" />
+                    <option name="startLine" value="52" />
+                    <option name="startCharacter" value="15" />
+                    <option name="endLine" value="52" />
+                    <option name="endCharacter" value="92" />
+                    <option name="language" value="java" />
+                  </SymbolRecordBean>
+                  <SymbolRecordBean>
+                    <option name="name" value="actualadditionalneeds" />
+                    <option name="kind" value="VARIABLE" />
+                    <option name="filePath" value="$PROJECT_DIR$/AutomationQA/RestAPIDEmo/src/test/java/com/restassured/PartialUpdateBooking.java" />
+                    <option name="startLine" value="55" />
+                    <option name="startCharacter" value="15" />
+                    <option name="endLine" value="55" />
+                    <option name="endCharacter" value="93" />
+                    <option name="language" value="java" />
+                  </SymbolRecordBean>
+                </list>
+              </option>
+            </FileEntry>
+          </value>
+        </entry>
+        <entry key="$PROJECT_DIR$/AutomationQA/RestAPIDEmo/src/test/java/com/restassured/UpdateBooking.java">
+          <value>
+            <FileEntry>
+              <option name="meta">
+                <FileMeta>
+                  <option name="timeStamp" value="1745241528097" />
+                  <option name="hash" value="2049979985" />
+                </FileMeta>
+              </option>
+              <option name="records">
+                <list>
+                  <SymbolRecordBean>
+                    <option name="name" value="UpdateBooking" />
+                    <option name="kind" value="CLASS" />
+                    <option name="filePath" value="$PROJECT_DIR$/AutomationQA/RestAPIDEmo/src/test/java/com/restassured/UpdateBooking.java" />
+                    <option name="startLine" value="11" />
+                    <option name="endLine" value="65" />
+                    <option name="endCharacter" value="1" />
+                    <option name="language" value="java" />
+                  </SymbolRecordBean>
+                  <SymbolRecordBean>
+                    <option name="name" value="updateBooking" />
+                    <option name="kind" value="METHOD" />
+                    <option name="filePath" value="$PROJECT_DIR$/AutomationQA/RestAPIDEmo/src/test/java/com/restassured/UpdateBooking.java" />
+                    <option name="startLine" value="12" />
+                    <option name="startCharacter" value="4" />
+                    <option name="endLine" value="63" />
+                    <option name="endCharacter" value="5" />
+                    <option name="language" value="java" />
+                  </SymbolRecordBean>
+                  <SymbolRecordBean>
+                    <option name="name" value="responseCreate" />
+                    <option name="kind" value="VARIABLE" />
+                    <option name="filePath" value="$PROJECT_DIR$/AutomationQA/RestAPIDEmo/src/test/java/com/restassured/UpdateBooking.java" />
+                    <option name="startLine" value="16" />
+                    <option name="startCharacter" value="17" />
+                    <option name="endLine" value="16" />
+                    <option name="endCharacter" value="55" />
+                    <option name="language" value="java" />
+                  </SymbolRecordBean>
+                  <SymbolRecordBean>
+                    <option name="name" value="bookingid" />
+                    <option name="kind" value="VARIABLE" />
+                    <option name="filePath" value="$PROJECT_DIR$/AutomationQA/RestAPIDEmo/src/test/java/com/restassured/UpdateBooking.java" />
+                    <option name="startLine" value="19" />
+                    <option name="startCharacter" value="12" />
+                    <option name="endLine" value="19" />
+                    <option name="endCharacter" value="69" />
+                    <option name="language" value="java" />
+                  </SymbolRecordBean>
+                  <SymbolRecordBean>
+                    <option name="name" value="body" />
+                    <option name="kind" value="VARIABLE" />
+                    <option name="filePath" value="$PROJECT_DIR$/AutomationQA/RestAPIDEmo/src/test/java/com/restassured/UpdateBooking.java" />
+                    <option name="startLine" value="22" />
+                    <option name="startCharacter" value="19" />
+                    <option name="endLine" value="22" />
+                    <option name="endCharacter" value="42" />
+                    <option name="language" value="java" />
+                  </SymbolRecordBean>
+                  <SymbolRecordBean>
+                    <option name="name" value="bookingdates" />
+                    <option name="kind" value="VARIABLE" />
+                    <option name="filePath" value="$PROJECT_DIR$/AutomationQA/RestAPIDEmo/src/test/java/com/restassured/UpdateBooking.java" />
+                    <option name="startLine" value="28" />
+                    <option name="startCharacter" value="19" />
+                    <option name="endLine" value="28" />
+                    <option name="endCharacter" value="50" />
+                    <option name="language" value="java" />
+                  </SymbolRecordBean>
+                  <SymbolRecordBean>
+                    <option name="name" value="responseUpdate" />
+                    <option name="kind" value="VARIABLE" />
+                    <option name="filePath" value="$PROJECT_DIR$/AutomationQA/RestAPIDEmo/src/test/java/com/restassured/UpdateBooking.java" />
+                    <option name="startLine" value="35" />
+                    <option name="startCharacter" value="17" />
+                    <option name="endLine" value="35" />
+                    <option name="endCharacter" value="185" />
+                    <option name="language" value="java" />
+                  </SymbolRecordBean>
+                  <SymbolRecordBean>
+                    <option name="name" value="softassert" />
+                    <option name="kind" value="VARIABLE" />
+                    <option name="filePath" value="$PROJECT_DIR$/AutomationQA/RestAPIDEmo/src/test/java/com/restassured/UpdateBooking.java" />
+                    <option name="startLine" value="40" />
+                    <option name="startCharacter" value="19" />
+                    <option name="endLine" value="40" />
+                    <option name="endCharacter" value="48" />
+                    <option name="language" value="java" />
+                  </SymbolRecordBean>
+                  <SymbolRecordBean>
+                    <option name="name" value="actualfirstname" />
+                    <option name="kind" value="VARIABLE" />
+                    <option name="filePath" value="$PROJECT_DIR$/AutomationQA/RestAPIDEmo/src/test/java/com/restassured/UpdateBooking.java" />
+                    <option name="startLine" value="41" />
+                    <option name="startCharacter" value="15" />
+                    <option name="endLine" value="41" />
+                    <option name="endCharacter" value="80" />
+                    <option name="language" value="java" />
+                  </SymbolRecordBean>
+                  <SymbolRecordBean>
+                    <option name="name" value="actuallastname" />
+                    <option name="kind" value="VARIABLE" />
+                    <option name="filePath" value="$PROJECT_DIR$/AutomationQA/RestAPIDEmo/src/test/java/com/restassured/UpdateBooking.java" />
+                    <option name="startLine" value="44" />
+                    <option name="startCharacter" value="15" />
+                    <option name="endLine" value="44" />
+                    <option name="endCharacter" value="78" />
+                    <option name="language" value="java" />
+                  </SymbolRecordBean>
+                  <SymbolRecordBean>
+                    <option name="name" value="price" />
+                    <option name="kind" value="VARIABLE" />
+                    <option name="filePath" value="$PROJECT_DIR$/AutomationQA/RestAPIDEmo/src/test/java/com/restassured/UpdateBooking.java" />
+                    <option name="startLine" value="47" />
+                    <option name="startCharacter" value="12" />
+                    <option name="endLine" value="47" />
+                    <option name="endCharacter" value="65" />
+                    <option name="language" value="java" />
+                  </SymbolRecordBean>
+                  <SymbolRecordBean>
+                    <option name="name" value="depositprice" />
+                    <option name="kind" value="VARIABLE" />
+                    <option name="filePath" value="$PROJECT_DIR$/AutomationQA/RestAPIDEmo/src/test/java/com/restassured/UpdateBooking.java" />
+                    <option name="startLine" value="50" />
+                    <option name="startCharacter" value="16" />
+                    <option name="endLine" value="50" />
+                    <option name="endCharacter" value="81" />
+                    <option name="language" value="java" />
+                  </SymbolRecordBean>
+                  <SymbolRecordBean>
+                    <option name="name" value="actualcheckin" />
+                    <option name="kind" value="VARIABLE" />
+                    <option name="filePath" value="$PROJECT_DIR$/AutomationQA/RestAPIDEmo/src/test/java/com/restassured/UpdateBooking.java" />
+                    <option name="startLine" value="53" />
+                    <option name="startCharacter" value="15" />
+                    <option name="endLine" value="53" />
+                    <option name="endCharacter" value="90" />
+                    <option name="language" value="java" />
+                  </SymbolRecordBean>
+                  <SymbolRecordBean>
+                    <option name="name" value="actualcheckout" />
+                    <option name="kind" value="VARIABLE" />
+                    <option name="filePath" value="$PROJECT_DIR$/AutomationQA/RestAPIDEmo/src/test/java/com/restassured/UpdateBooking.java" />
+                    <option name="startLine" value="56" />
+                    <option name="startCharacter" value="15" />
+                    <option name="endLine" value="56" />
+                    <option name="endCharacter" value="92" />
+                    <option name="language" value="java" />
+                  </SymbolRecordBean>
+                  <SymbolRecordBean>
+                    <option name="name" value="actualadditionalneeds" />
+                    <option name="kind" value="VARIABLE" />
+                    <option name="filePath" value="$PROJECT_DIR$/AutomationQA/RestAPIDEmo/src/test/java/com/restassured/UpdateBooking.java" />
+                    <option name="startLine" value="59" />
+                    <option name="startCharacter" value="15" />
+                    <option name="endLine" value="59" />
+                    <option name="endCharacter" value="93" />
+                    <option name="language" value="java" />
+                  </SymbolRecordBean>
+                </list>
+              </option>
+            </FileEntry>
+          </value>
+        </entry>
+      </map>
+    </option>
+  </component>
+</project>
